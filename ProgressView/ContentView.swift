@@ -19,7 +19,7 @@ struct ContentView: View {
                       .tint(.red)
                       .scaleEffect(4.0)
             }
-            
+            Spacer()
             Spacer()
             
             Button("Toggle Progress View"){
